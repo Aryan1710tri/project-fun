@@ -16,6 +16,6 @@ app.get('/login',(req,res)=> {
 app.get('/youtube',  (req,res)=>{
     res.send("<h2>chai aur code </h2>")
 })
-app.listen(process.env.PORT,() => {
+app.listen(port,() => {
     console.log('example app listening on port ${port}')
-})
+});
